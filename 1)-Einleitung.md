@@ -4,4 +4,4 @@ Gegeben ist der Code von einem funktionstüchtigen Texteditor. Dieser ist jedoch
 Ziel: 
 Erstellung eines Texteditor Programms. Der Editor soll Benutzer freundlich gestaltet werden und auf verschiedenen Desktops (MAC-Windows-Linux) laufen.
 
-Randbedingungen:
+Randbedingungen: 
